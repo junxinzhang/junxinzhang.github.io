@@ -11,6 +11,7 @@ import os
 import sys
 import unicodedata
 from urllib.parse import quote
+import mac_rental as mr_mod
 
 ROOT = "/Users/jason/workspace/junxinzhang.github.io/projects/claude-ops"
 I18N_DIR = os.path.join(ROOT, "_i18n")
@@ -1401,6 +1402,7 @@ def render_index(loc: dict, d: dict, shared: dict, base_css: str) -> str:
       <ul class="nav-links">
         <li><a href="#service">{esc(d["nav"]["service"])}</a></li>
         <li><a href="#pricing">{esc(d["nav"]["pricing"])}</a></li>
+        <li><a href="mac-rental.html">{esc(mr_mod.get_copy(loc["slug"])["nav_label"])}</a></li>
         <li><a href="#security">{esc(d["nav"]["security"])}</a></li>
         <li><a href="#process">{esc(d["nav"]["process"])}</a></li>
         <li><a href="#faq">{esc(d["nav"]["faq"])}</a></li>
@@ -1621,6 +1623,19 @@ def render_index(loc: dict, d: dict, shared: dict, base_css: str) -> str:
             </div>
           </div>
         </details>
+
+        <!-- Bare-Metal Mac Rental Callout (Non-cannibalizing entry point) -->
+        <div class="card" style="margin-top:22px;padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:linear-gradient(135deg,rgba(255,255,255,.035),rgba(217,119,87,.07));border:1px solid rgba(217,119,87,.28)">
+          <div style="display:flex;align-items:center;gap:16px;flex:1;min-width:260px">
+            <img src="{asset_prefix}assets/mac-rental/mac-mini-tile.png" alt="Mac mini" loading="lazy" style="height:44px;width:auto;object-fit:contain;flex-shrink:0">
+            <div>
+              <span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--primary-strong);margin-bottom:4px">{esc(mr_mod.get_copy(loc["slug"])["home_callout_tag"])}</span>
+              <div style="font-weight:700;font-size:15.5px;margin-bottom:4px">{esc(mr_mod.get_copy(loc["slug"])["home_callout_title"])}</div>
+              <div style="font-size:13px;color:var(--muted);line-height:1.5">{esc(mr_mod.get_copy(loc["slug"])["home_callout_desc"])}</div>
+            </div>
+          </div>
+          <a class="btn btn-ghost" href="mac-rental.html" style="white-space:nowrap;flex-shrink:0">{esc(mr_mod.get_copy(loc["slug"])["home_callout_cta"])}</a>
+        </div>
 
         <div class="stripe-trust">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
@@ -2920,6 +2935,18 @@ def main():
             with open(os.path.join(out_dir, f"{doc_key}.html"), "w", encoding="utf-8") as f:
                 f.write(l_html)
             built_files += 1
+
+        mr_html = mr_mod.render_mac_rental(loc, d, shared, base_css, {
+            "build_hreflang_tags": build_hreflang_tags,
+            "build_google_font_links": build_google_font_links,
+            "build_lang_switcher_html": build_lang_switcher_html,
+            "build_lang_switcher_js": build_lang_switcher_js,
+            "page_abs_url": page_abs_url,
+            "LANG_SWITCHER_CSS": LANG_SWITCHER_CSS,
+        })
+        with open(os.path.join(out_dir, "mac-rental.html"), "w", encoding="utf-8") as f:
+            f.write(mr_html)
+        built_files += 1
 
     print(f"Built {built_files} HTML files across {len(target_slugs)} locale(s): {', '.join(target_slugs)}")
 

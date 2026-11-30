@@ -790,5 +790,266 @@
       "ry": 100.0,
       "ty": 116.2
     }
+  },
+  "mac_rental": {
+    "USD": {
+      "sym": "$",
+      "mac_m6_16_512": {
+        "qtr_mo": 179,
+        "qtr_total": 537,
+        "yr_mo": 159,
+        "yr_total": 1908
+      },
+      "mac_m4p_48_1t": {
+        "qtr_mo": 299,
+        "qtr_total": 897,
+        "yr_mo": 269,
+        "yr_total": 3228
+      },
+      "mac_m5p_24_512": {
+        "qtr_mo": 259,
+        "qtr_total": 777,
+        "yr_mo": 229,
+        "yr_total": 2748
+      },
+      "mac_m5p_48_1t": {
+        "qtr_mo": 359,
+        "qtr_total": 1077,
+        "yr_mo": 319,
+        "yr_total": 3828
+      },
+      "mac_m5u_96_4t": {
+        "mo": 599,
+        "yr_mo": 799,
+        "yr_total": 9588
+      },
+      "mac_m5u_512_8t": {
+        "mo": 1499,
+        "yr_mo": 1899,
+        "yr_total": 22788
+      }
+    },
+    "CNY": {
+      "sym": "¥",
+      "mac_m6_16_512": {
+        "qtr_mo": 1299,
+        "qtr_total": 3897,
+        "yr_mo": 1149,
+        "yr_total": 13788
+      },
+      "mac_m4p_48_1t": {
+        "qtr_mo": 2169,
+        "qtr_total": 6507,
+        "yr_mo": 1949,
+        "yr_total": 23388
+      },
+      "mac_m5p_24_512": {
+        "qtr_mo": 1879,
+        "qtr_total": 5637,
+        "yr_mo": 1659,
+        "yr_total": 19908
+      },
+      "mac_m5p_48_1t": {
+        "qtr_mo": 2599,
+        "qtr_total": 7797,
+        "yr_mo": 2309,
+        "yr_total": 27708
+      },
+      "mac_m5u_96_4t": {
+        "mo": 4339,
+        "yr_mo": 5789,
+        "yr_total": 69468
+      },
+      "mac_m5u_512_8t": {
+        "mo": 10869,
+        "yr_mo": 13769,
+        "yr_total": 165228
+      }
+    },
+    "AUD": {
+      "sym": "A$",
+      "mac_m6_16_512": {
+        "qtr_mo": 279,
+        "qtr_total": 837,
+        "yr_mo": 249,
+        "yr_total": 2988
+      },
+      "mac_m4p_48_1t": {
+        "qtr_mo": 459,
+        "qtr_total": 1377,
+        "yr_mo": 419,
+        "yr_total": 5028
+      },
+      "mac_m5p_24_512": {
+        "qtr_mo": 399,
+        "qtr_total": 1197,
+        "yr_mo": 349,
+        "yr_total": 4188
+      },
+      "mac_m5p_48_1t": {
+        "qtr_mo": 559,
+        "qtr_total": 1677,
+        "yr_mo": 489,
+        "yr_total": 5868
+      },
+      "mac_m5u_96_4t": {
+        "mo": 929,
+        "yr_mo": 1239,
+        "yr_total": 14868
+      },
+      "mac_m5u_512_8t": {
+        "mo": 2319,
+        "yr_mo": 2939,
+        "yr_total": 35268
+      }
+    },
+    "EUR": {
+      "sym": "€",
+      "mac_m6_16_512": {
+        "qtr_mo": 159,
+        "qtr_total": 477,
+        "yr_mo": 149,
+        "yr_total": 1788
+      },
+      "mac_m4p_48_1t": {
+        "qtr_mo": 279,
+        "qtr_total": 837,
+        "yr_mo": 249,
+        "yr_total": 2988
+      },
+      "mac_m5p_24_512": {
+        "qtr_mo": 239,
+        "qtr_total": 717,
+        "yr_mo": 209,
+        "yr_total": 2508
+      },
+      "mac_m5p_48_1t": {
+        "qtr_mo": 329,
+        "qtr_total": 987,
+        "yr_mo": 289,
+        "yr_total": 3468
+      },
+      "mac_m5u_96_4t": {
+        "mo": 549,
+        "yr_mo": 739,
+        "yr_total": 8868
+      },
+      "mac_m5u_512_8t": {
+        "mo": 1379,
+        "yr_mo": 1749,
+        "yr_total": 20988
+      }
+    },
+    "SGD": {
+      "sym": "S$",
+      "mac_m6_16_512": {
+        "qtr_mo": 239,
+        "qtr_total": 717,
+        "yr_mo": 209,
+        "yr_total": 2508
+      },
+      "mac_m4p_48_1t": {
+        "qtr_mo": 399,
+        "qtr_total": 1197,
+        "yr_mo": 359,
+        "yr_total": 4308
+      },
+      "mac_m5p_24_512": {
+        "qtr_mo": 349,
+        "qtr_total": 1047,
+        "yr_mo": 309,
+        "yr_total": 3708
+      },
+      "mac_m5p_48_1t": {
+        "qtr_mo": 479,
+        "qtr_total": 1437,
+        "yr_mo": 429,
+        "yr_total": 5148
+      },
+      "mac_m5u_96_4t": {
+        "mo": 799,
+        "yr_mo": 1069,
+        "yr_total": 12828
+      },
+      "mac_m5u_512_8t": {
+        "mo": 2009,
+        "yr_mo": 2539,
+        "yr_total": 30468
+      }
+    },
+    "CAD": {
+      "sym": "C$",
+      "mac_m6_16_512": {
+        "qtr_mo": 249,
+        "qtr_total": 747,
+        "yr_mo": 219,
+        "yr_total": 2628
+      },
+      "mac_m4p_48_1t": {
+        "qtr_mo": 419,
+        "qtr_total": 1257,
+        "yr_mo": 379,
+        "yr_total": 4548
+      },
+      "mac_m5p_24_512": {
+        "qtr_mo": 359,
+        "qtr_total": 1077,
+        "yr_mo": 319,
+        "yr_total": 3828
+      },
+      "mac_m5p_48_1t": {
+        "qtr_mo": 499,
+        "qtr_total": 1497,
+        "yr_mo": 449,
+        "yr_total": 5388
+      },
+      "mac_m5u_96_4t": {
+        "mo": 839,
+        "yr_mo": 1119,
+        "yr_total": 13428
+      },
+      "mac_m5u_512_8t": {
+        "mo": 2099,
+        "yr_mo": 2659,
+        "yr_total": 31908
+      }
+    },
+    "NZD": {
+      "sym": "NZ$",
+      "mac_m6_16_512": {
+        "qtr_mo": 299,
+        "qtr_total": 897,
+        "yr_mo": 269,
+        "yr_total": 3228
+      },
+      "mac_m4p_48_1t": {
+        "qtr_mo": 499,
+        "qtr_total": 1497,
+        "yr_mo": 449,
+        "yr_total": 5388
+      },
+      "mac_m5p_24_512": {
+        "qtr_mo": 439,
+        "qtr_total": 1317,
+        "yr_mo": 379,
+        "yr_total": 4548
+      },
+      "mac_m5p_48_1t": {
+        "qtr_mo": 599,
+        "qtr_total": 1797,
+        "yr_mo": 539,
+        "yr_total": 6468
+      },
+      "mac_m5u_96_4t": {
+        "mo": 1009,
+        "yr_mo": 1339,
+        "yr_total": 16068
+      },
+      "mac_m5u_512_8t": {
+        "mo": 2519,
+        "yr_mo": 3189,
+        "yr_total": 38268
+      }
+    }
   }
 }
