@@ -619,7 +619,7 @@ def render_mac_rental(loc: dict, d: dict, shared: dict, base_css: str, helpers: 
             f'              <ul class="mr-list">{lis}</ul>\n'
             f'            </div>\n'
             f'            <div class="mr-actions">\n'
-            f'              <a class="{b_cls}" data-awx-btn href="{esc(href)}">{esc(cp["btn_airwallex"])}</a>\n'
+            f'              <a class="{b_cls}" data-awx-btn href="{esc(href)}" target="_blank" rel="noopener">{esc(cp["btn_airwallex"])}</a>\n'
             f'            </div>\n'
             f'          </article>'
         )
@@ -646,7 +646,7 @@ def render_mac_rental(loc: dict, d: dict, shared: dict, base_css: str, helpers: 
             f'              <ul class="mr-list">{lis}</ul>\n'
             f'            </div>\n'
             f'            <div class="mr-actions">\n'
-            f'              <a class="{b_cls}" data-awx-btn href="{esc(href)}">{esc(cp["btn_airwallex"])}</a>\n'
+            f'              <a class="{b_cls}" data-awx-btn href="{esc(href)}" target="_blank" rel="noopener">{esc(cp["btn_airwallex"])}</a>\n'
             f'              <a class="mr-sub-link" href="mailto:jason2023zhang@gmail.com?subject={esc(card["name"])}%20({esc(card["spec"])})">{esc(cp["btn_contact"])}</a>\n'
             f'            </div>\n'
             f'          </article>'
@@ -879,31 +879,8 @@ def render_mac_rental(loc: dict, d: dict, shared: dict, base_css: str, helpers: 
       b.addEventListener('click', function(){{ studioCycle = b.dataset.studioCycle; render(); }});
     }});
 
-    // One-click Airwallex checkout (same tab, zero pop-up block, automatic retry)
-    document.addEventListener('click', function(ev){{
-      var a = ev.target.closest('a[data-awx-btn]');
-      if (!a || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
-      ev.preventDefault();
-      if (a.classList.contains('is-loading')) return;
-      var url = a.getAttribute('href');
-      var orig = a.textContent;
-      a.classList.add('is-loading');
-      a.textContent = TPL.loading;
-      fetch(url, {{ method: 'POST', headers: {{ 'Accept': 'application/json' }} }})
-        .then(function(r){{ return r.json().then(function(j){{ return {{ ok: r.ok, j: j }}; }}); }})
-        .then(function(res){{
-          if (res.ok && res.j && res.j.url) {{
-            window.location.href = res.j.url;
-          }} else {{
-            window.location.href = url;
-          }}
-        }})
-        .catch(function(){{
-          a.classList.remove('is-loading');
-          a.textContent = orig;
-          window.location.href = url;
-        }});
-    }});
+    // Airwallex checkout links open natively in a new tab (target="_blank") via the server interstitial,
+    // preserving the pricing page and avoiding Safari/Chrome async window.open popup blockers.
 
     if (location.search.indexOf('checkout=success') !== -1) {{
       var t = document.getElementById('mr-toast');
