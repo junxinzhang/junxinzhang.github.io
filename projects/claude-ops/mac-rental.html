@@ -925,7 +925,7 @@
     .mr-tbtn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 9px; border: 0; background: transparent; color: var(--muted); font-size: 13.5px; font-weight: 600; cursor: pointer; transition: .18s; }
     .mr-tbtn.active { background: var(--primary, #d97757); color: #fff; }
     .mr-tpill { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: rgba(255,255,255,.16); font-weight: 700; }
-    .mr-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .mr-grid-4 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
     .mr-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
     @media (max-width: 1120px) { .mr-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 680px) { .mr-grid-4, .mr-grid-2 { grid-template-columns: 1fr; } }
@@ -1001,9 +1001,9 @@
       <div class="container">
         <div class="mr-eyebrow">Airwallex 全球直付 · 9 国原生宽带物理整机 · 零虚拟化</div>
         <h1>海外独享物理 Mac 裸机租购</h1>
-        <p class="mr-lead">专为本地开源大模型（Ollama / DeepSeek / MLX）、iOS CI/CD 构建与海外原生环境打造。Mac mini 年付 12 个月机器产权归您所有；Mac Studio 旗舰算力支持灵活月付。</p>
+        <p class="mr-lead">专为本地开源大模型（Ollama / DeepSeek / MLX）、iOS CI/CD 构建与海外原生环境打造。Mac mini 年付 12 个月机器产权归您所有；Mac Studio 旗舰算力支持灵活月付，累计满 3 年机器归您所有。</p>
         <div class="mr-banner">
-          <strong>核心政策：年付 12 个月 = 全年原生宽带托管 + 满期真机归您所有</strong>
+          <strong>核心政策：Mac mini 年付 12 月送真机 · Mac Studio 累计满 3 年送真机</strong>
           <span>同价云厂商（如 MacStadium / Scaleway）租完收回；Zaokit 年付满 12 个月硬件归属权直接转移给您（邮寄回国邮费与清关自理，或满期后仅需 $49/月继续机房托管）。</span>
         </div>
         <div class="mr-cur-wrap" role="group" aria-label="Currency">
@@ -1032,6 +1032,21 @@
           </div>
         </div>
         <div class="mr-grid-4">
+          <article class="mr-card" data-sku="mac_m6_16_256" data-kind="mini">
+            <div>
+              <span class="mr-badge">入门爆款 · 年付送真机</span>
+              <div class="mr-img-box"><img src="assets/mac-rental/mac-mini-tile.png" alt="Mac mini · M6 芯片（入门）" loading="lazy"></div>
+              <h3>Mac mini · M6 芯片（入门）</h3>
+              <div class="mr-spec">16GB 统一内存 · 256GB SSD</div>
+              <p class="mr-fit">适合轻量独立开发、跨境原生住宅环境与 24h 自动化常驻脚本</p>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>209</span><small>/月</small></div>
+              <p class="mr-subnote" data-subnote>年付一次结清 $2,508 · 满 12 月机器归您</p>
+              <ul class="mr-list"><li>Apple M6 芯片 · 16GB 统一内存 · 256GB NVMe SSD</li><li>物理整机独享 + 完整 macOS Root 管理员权限</li><li>9 国原生本地宽带节点任选（澳/美/新/日/加等）</li><li>年付 12 个月满期机器归您（邮寄回国邮费自理）</li></ul>
+            </div>
+            <div class="mr-actions">
+              <a class="btn btn-ghost" data-awx-btn href="/api/airwallex/checkout?plan=mac_m6_16_256_yr_USD&amp;locale=zh">Airwallex 立即开通</a>
+            </div>
+          </article>
           <article class="mr-card featured" data-sku="mac_m6_16_512" data-kind="mini">
             <div>
               <span class="mr-badge">引流爆款 · 年付送真机</span>
@@ -1039,8 +1054,8 @@
               <h3>Mac mini · M6 芯片</h3>
               <div class="mr-spec">16GB 统一内存 · 512GB SSD</div>
               <p class="mr-fit">适合独立开发、跨境原生环境、24h 自动化脚本与轻量 AI 工作流</p>
-              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>159</span><small>/月</small></div>
-              <p class="mr-subnote" data-subnote>年付一次结清 $1,908 · 满 12 月机器归您</p>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>249</span><small>/月</small></div>
+              <p class="mr-subnote" data-subnote>年付一次结清 $2,988 · 满 12 月机器归您</p>
               <ul class="mr-list"><li>Apple M6 芯片 · 16GB 统一内存 · 512GB NVMe SSD</li><li>物理整机独享 + 完整 macOS Root 管理员权限</li><li>9 国原生本地宽带节点任选（澳/美/新/日/加等）</li><li>年付 12 个月满期机器归您（邮寄回国邮费自理）</li></ul>
             </div>
             <div class="mr-actions">
@@ -1054,8 +1069,8 @@
               <h3>Mac mini · M4 Pro 芯片</h3>
               <div class="mr-spec">48GB 统一内存 · 1TB SSD</div>
               <p class="mr-fit">适合 Xcode / Docker 重度编译、32B 本地模型推理与多开容器</p>
-              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>269</span><small>/月</small></div>
-              <p class="mr-subnote" data-subnote>年付一次结清 $3,228 · 满 12 月机器归您</p>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>419</span><small>/月</small></div>
+              <p class="mr-subnote" data-subnote>年付一次结清 $5,028 · 满 12 月机器归您</p>
               <ul class="mr-list"><li>Apple M4 Pro 芯片 · 48GB 统一内存 · 1TB NVMe SSD</li><li>高内存带宽，轻松承载多容器与本地 32B 量化模型</li><li>Thunderbolt 5 架构 + 物理整机独享 + Root 权限</li><li>年付 12 个月满期机器归您（或满期后 $49/月续托管）</li></ul>
             </div>
             <div class="mr-actions">
@@ -1069,8 +1084,8 @@
               <h3>Mac mini · M5 Pro 芯片</h3>
               <div class="mr-spec">24GB 统一内存 · 512GB SSD</div>
               <p class="mr-fit">适合追求最新一代单核/GPU 性能的 iOS CI/CD 与高频开发</p>
-              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>229</span><small>/月</small></div>
-              <p class="mr-subnote" data-subnote>年付一次结清 $2,748 · 满 12 月机器归您</p>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>359</span><small>/月</small></div>
+              <p class="mr-subnote" data-subnote>年付一次结清 $4,308 · 满 12 月机器归您</p>
               <ul class="mr-list"><li>Apple M5 Pro 芯片 · 24GB 统一内存 · 512GB NVMe SSD</li><li>新一代神经网络引擎，编译与本地推理提速显著</li><li>物理整机独享 + RustDesk / SSH / 屏幕共享全开</li><li>年付 12 个月满期机器归您（邮寄回国邮费自理）</li></ul>
             </div>
             <div class="mr-actions">
@@ -1084,8 +1099,8 @@
               <h3>Mac mini · M5 Pro 芯片</h3>
               <div class="mr-spec">48GB 统一内存 · 1TB SSD</div>
               <p class="mr-fit">适合全栈重度研发、多 Agent 本地并发与 48GB 级私有模型部署</p>
-              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>319</span><small>/月</small></div>
-              <p class="mr-subnote" data-subnote>年付一次结清 $3,828 · 满 12 月机器归您</p>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>519</span><small>/月</small></div>
+              <p class="mr-subnote" data-subnote>年付一次结清 $6,228 · 满 12 月机器归您</p>
               <ul class="mr-list"><li>Apple M5 Pro 芯片 · 48GB 统一内存 · 1TB NVMe SSD</li><li>大内存 + 新架构双重加持，兼顾开发与本地 AI 算力</li><li>9 国原生宽带物理机房 + Apple 原厂硬件质保</li><li>年付 12 个月满期机器归您（或满期后 $49/月续托管）</li></ul>
             </div>
             <div class="mr-actions">
@@ -1102,11 +1117,11 @@
           <div>
             <p class="section-tag">MAC STUDIO · 唯一支持月付的裸机</p>
             <h2>Mac Studio M5 Ultra 旗舰算力</h2>
-            <p>超高统一内存带宽，本地流畅运行 70B–671B 开源大模型与多 Agent 推理集群。支持灵活按月租用，或年付 12 个月满期拥有整机。</p>
+            <p>超高统一内存带宽，本地流畅运行 70B–671B 开源大模型与多 Agent 推理集群。唯一支持灵活按月付的裸机，月付或年付累计满 36 个月（3 年）机器归属权归您所有。</p>
           </div>
           <div class="mr-toggle" id="studio-toggle" role="tablist">
             <button type="button" class="mr-tbtn active" data-studio-cycle="mo">按月付 · 唯一支持月付 <span class="mr-tpill">灵活纯租</span></button>
-            <button type="button" class="mr-tbtn" data-studio-cycle="yr">年付 12 个月 · 满期送真机 <span class="mr-tpill">机器归你</span></button>
+            <button type="button" class="mr-tbtn" data-studio-cycle="yr">年付优惠 · 满 3 年送真机 <span class="mr-tpill">更省钱</span></button>
           </div>
         </div>
         <div class="mr-grid-2">
@@ -1118,8 +1133,8 @@
               <div class="mr-spec">96GB 统一内存 · 4TB SSD</div>
               <p class="mr-fit">面向 70B–120B 本地开源大模型、多 Agent 推理集群与 4K/8K 渲染</p>
               <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>599</span><small>/月</small></div>
-              <p class="mr-subnote rental" data-subnote>按月自动续费 $599 / 月（纯租用，不含送机）</p>
-              <ul class="mr-list"><li>Apple M5 Ultra 旗舰芯片 · 96GB 超高带宽统一内存</li><li>4TB 超高速原生 SSD，轻松存放多套本地权重与数据集</li><li>唯一支持按月灵活租用的物理裸机（亦可选年付满 12 月送真机）</li><li>10Gb 以太网 + 9 国原生机房托管 + 硬件故障极速响应</li></ul>
+              <p class="mr-subnote" data-subnote>按月续费 $599 / 月 · 累计满 36 个月机器归您</p>
+              <ul class="mr-list"><li>Apple M5 Ultra 旗舰芯片 · 96GB 超高带宽统一内存</li><li>4TB 超高速原生 SSD，轻松存放多套本地权重与数据集</li><li>唯一支持按月灵活租用的物理裸机，累计满 36 个月（3 年）归属权归您</li><li>10Gb 以太网 + 9 国原生机房托管 + 硬件故障极速响应</li></ul>
             </div>
             <div class="mr-actions">
               <a class="btn btn-ghost" data-awx-btn href="/api/airwallex/checkout?plan=mac_m5u_96_4t_mo_USD&amp;locale=zh">Airwallex 立即开通</a>
@@ -1133,9 +1148,9 @@
               <h3>Mac Studio · M5 Ultra 顶配</h3>
               <div class="mr-spec">512GB 统一内存 · 8TB SSD</div>
               <p class="mr-fit">单机直跑满血 DeepSeek-R1 / 671B 超大参数私有模型，企业级 AI 研发首选</p>
-              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>1,499</span><small>/月</small></div>
-              <p class="mr-subnote rental" data-subnote>按月自动续费 $1,499 / 月（纯租用，不含送机）</p>
-              <ul class="mr-list"><li>Apple M5 Ultra 满血版 · 512GB 巨量统一内存</li><li>8TB 旗舰级 SSD 存储，告别多卡互联通信瓶颈</li><li>支持按月租用或年付 12 个月满期产权转移（支持对公发票）</li><li>独立机位供电 + 专属网络带宽 + 硬件级完全物理隔离</li></ul>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>1,799</span><small>/月</small></div>
+              <p class="mr-subnote" data-subnote>按月续费 $1,799 / 月 · 累计满 36 个月机器归您</p>
+              <ul class="mr-list"><li>Apple M5 Ultra 满血版 · 512GB 巨量统一内存</li><li>8TB 旗舰级 SSD 存储，告别多卡互联通信瓶颈</li><li>支持按月或按年订阅，累计满 36 个月（3 年）满期产权转移（支持对公发票）</li><li>独立机位供电 + 专属网络带宽 + 硬件级完全物理隔离</li></ul>
             </div>
             <div class="mr-actions">
               <a class="btn btn-primary" data-awx-btn href="/api/airwallex/checkout?plan=mac_m5u_512_8t_mo_USD&amp;locale=zh">Airwallex 立即开通</a>
@@ -1178,8 +1193,8 @@
 
   <script>
   (function(){
-    var PRICES = {"USD":{"sym":"$","mac_m6_16_512":{"qtr_mo":179,"qtr_total":537,"yr_mo":159,"yr_total":1908},"mac_m4p_48_1t":{"qtr_mo":299,"qtr_total":897,"yr_mo":269,"yr_total":3228},"mac_m5p_24_512":{"qtr_mo":259,"qtr_total":777,"yr_mo":229,"yr_total":2748},"mac_m5p_48_1t":{"qtr_mo":359,"qtr_total":1077,"yr_mo":319,"yr_total":3828},"mac_m5u_96_4t":{"mo":599,"yr_mo":799,"yr_total":9588},"mac_m5u_512_8t":{"mo":1499,"yr_mo":1899,"yr_total":22788}},"CNY":{"sym":"¥","mac_m6_16_512":{"qtr_mo":1299,"qtr_total":3897,"yr_mo":1149,"yr_total":13788},"mac_m4p_48_1t":{"qtr_mo":2169,"qtr_total":6507,"yr_mo":1949,"yr_total":23388},"mac_m5p_24_512":{"qtr_mo":1879,"qtr_total":5637,"yr_mo":1659,"yr_total":19908},"mac_m5p_48_1t":{"qtr_mo":2599,"qtr_total":7797,"yr_mo":2309,"yr_total":27708},"mac_m5u_96_4t":{"mo":4339,"yr_mo":5789,"yr_total":69468},"mac_m5u_512_8t":{"mo":10869,"yr_mo":13769,"yr_total":165228}},"AUD":{"sym":"A$","mac_m6_16_512":{"qtr_mo":279,"qtr_total":837,"yr_mo":249,"yr_total":2988},"mac_m4p_48_1t":{"qtr_mo":459,"qtr_total":1377,"yr_mo":419,"yr_total":5028},"mac_m5p_24_512":{"qtr_mo":399,"qtr_total":1197,"yr_mo":349,"yr_total":4188},"mac_m5p_48_1t":{"qtr_mo":559,"qtr_total":1677,"yr_mo":489,"yr_total":5868},"mac_m5u_96_4t":{"mo":929,"yr_mo":1239,"yr_total":14868},"mac_m5u_512_8t":{"mo":2319,"yr_mo":2939,"yr_total":35268}},"EUR":{"sym":"€","mac_m6_16_512":{"qtr_mo":159,"qtr_total":477,"yr_mo":149,"yr_total":1788},"mac_m4p_48_1t":{"qtr_mo":279,"qtr_total":837,"yr_mo":249,"yr_total":2988},"mac_m5p_24_512":{"qtr_mo":239,"qtr_total":717,"yr_mo":209,"yr_total":2508},"mac_m5p_48_1t":{"qtr_mo":329,"qtr_total":987,"yr_mo":289,"yr_total":3468},"mac_m5u_96_4t":{"mo":549,"yr_mo":739,"yr_total":8868},"mac_m5u_512_8t":{"mo":1379,"yr_mo":1749,"yr_total":20988}},"SGD":{"sym":"S$","mac_m6_16_512":{"qtr_mo":239,"qtr_total":717,"yr_mo":209,"yr_total":2508},"mac_m4p_48_1t":{"qtr_mo":399,"qtr_total":1197,"yr_mo":359,"yr_total":4308},"mac_m5p_24_512":{"qtr_mo":349,"qtr_total":1047,"yr_mo":309,"yr_total":3708},"mac_m5p_48_1t":{"qtr_mo":479,"qtr_total":1437,"yr_mo":429,"yr_total":5148},"mac_m5u_96_4t":{"mo":799,"yr_mo":1069,"yr_total":12828},"mac_m5u_512_8t":{"mo":2009,"yr_mo":2539,"yr_total":30468}},"CAD":{"sym":"C$","mac_m6_16_512":{"qtr_mo":249,"qtr_total":747,"yr_mo":219,"yr_total":2628},"mac_m4p_48_1t":{"qtr_mo":419,"qtr_total":1257,"yr_mo":379,"yr_total":4548},"mac_m5p_24_512":{"qtr_mo":359,"qtr_total":1077,"yr_mo":319,"yr_total":3828},"mac_m5p_48_1t":{"qtr_mo":499,"qtr_total":1497,"yr_mo":449,"yr_total":5388},"mac_m5u_96_4t":{"mo":839,"yr_mo":1119,"yr_total":13428},"mac_m5u_512_8t":{"mo":2099,"yr_mo":2659,"yr_total":31908}},"NZD":{"sym":"NZ$","mac_m6_16_512":{"qtr_mo":299,"qtr_total":897,"yr_mo":269,"yr_total":3228},"mac_m4p_48_1t":{"qtr_mo":499,"qtr_total":1497,"yr_mo":449,"yr_total":5388},"mac_m5p_24_512":{"qtr_mo":439,"qtr_total":1317,"yr_mo":379,"yr_total":4548},"mac_m5p_48_1t":{"qtr_mo":599,"qtr_total":1797,"yr_mo":539,"yr_total":6468},"mac_m5u_96_4t":{"mo":1009,"yr_mo":1339,"yr_total":16068},"mac_m5u_512_8t":{"mo":2519,"yr_mo":3189,"yr_total":38268}}};
-    var TPL = {"yr":"年付一次结清 {sym}{total} · 满 12 月机器归您","qtr":"季度付 {sym}{total} / 3 个月（纯租用，不含送机）","mo":"按月自动续费 {sym}{total} / 月（纯租用，不含送机）","loading":"正在跳转 Airwallex 收银台...","btn":"Airwallex 立即开通","locale":"zh"};
+    var PRICES = {"USD":{"sym":"$","mac_m6_16_256":{"qtr_mo":239,"qtr_total":717,"yr_mo":209,"yr_total":2508},"mac_m6_16_512":{"qtr_mo":279,"qtr_total":837,"yr_mo":249,"yr_total":2988},"mac_m5p_24_512":{"qtr_mo":399,"qtr_total":1197,"yr_mo":359,"yr_total":4308},"mac_m4p_48_1t":{"qtr_mo":459,"qtr_total":1377,"yr_mo":419,"yr_total":5028},"mac_m5p_48_1t":{"qtr_mo":569,"qtr_total":1707,"yr_mo":519,"yr_total":6228},"mac_m5u_96_4t":{"mo":599,"yr_mo":549,"yr_total":6588},"mac_m5u_512_8t":{"mo":1799,"yr_mo":1699,"yr_total":20388}},"CNY":{"sym":"¥","mac_m6_16_256":{"qtr_mo":1729,"qtr_total":5187,"yr_mo":1519,"yr_total":18228},"mac_m6_16_512":{"qtr_mo":2019,"qtr_total":6057,"yr_mo":1809,"yr_total":21708},"mac_m5p_24_512":{"qtr_mo":2889,"qtr_total":8667,"yr_mo":2599,"yr_total":31188},"mac_m4p_48_1t":{"qtr_mo":3329,"qtr_total":9987,"yr_mo":3039,"yr_total":36468},"mac_m5p_48_1t":{"qtr_mo":4129,"qtr_total":12387,"yr_mo":3759,"yr_total":45108},"mac_m5u_96_4t":{"mo":4339,"yr_mo":3979,"yr_total":47748},"mac_m5u_512_8t":{"mo":13039,"yr_mo":12319,"yr_total":147828}},"AUD":{"sym":"A$","mac_m6_16_256":{"qtr_mo":369,"qtr_total":1107,"yr_mo":319,"yr_total":3828},"mac_m6_16_512":{"qtr_mo":429,"qtr_total":1287,"yr_mo":389,"yr_total":4668},"mac_m5p_24_512":{"qtr_mo":619,"qtr_total":1857,"yr_mo":559,"yr_total":6708},"mac_m4p_48_1t":{"qtr_mo":709,"qtr_total":2127,"yr_mo":649,"yr_total":7788},"mac_m5p_48_1t":{"qtr_mo":879,"qtr_total":2637,"yr_mo":799,"yr_total":9588},"mac_m5u_96_4t":{"mo":929,"yr_mo":849,"yr_total":10188},"mac_m5u_512_8t":{"mo":2789,"yr_mo":2629,"yr_total":31548}},"EUR":{"sym":"€","mac_m6_16_256":{"qtr_mo":219,"qtr_total":657,"yr_mo":189,"yr_total":2268},"mac_m6_16_512":{"qtr_mo":259,"qtr_total":777,"yr_mo":229,"yr_total":2748},"mac_m5p_24_512":{"qtr_mo":369,"qtr_total":1107,"yr_mo":329,"yr_total":3948},"mac_m4p_48_1t":{"qtr_mo":419,"qtr_total":1257,"yr_mo":389,"yr_total":4668},"mac_m5p_48_1t":{"qtr_mo":519,"qtr_total":1557,"yr_mo":479,"yr_total":5748},"mac_m5u_96_4t":{"mo":549,"yr_mo":509,"yr_total":6108},"mac_m5u_512_8t":{"mo":1659,"yr_mo":1559,"yr_total":18708}},"SGD":{"sym":"S$","mac_m6_16_256":{"qtr_mo":319,"qtr_total":957,"yr_mo":279,"yr_total":3348},"mac_m6_16_512":{"qtr_mo":369,"qtr_total":1107,"yr_mo":329,"yr_total":3948},"mac_m5p_24_512":{"qtr_mo":529,"qtr_total":1587,"yr_mo":479,"yr_total":5748},"mac_m4p_48_1t":{"qtr_mo":619,"qtr_total":1857,"yr_mo":559,"yr_total":6708},"mac_m5p_48_1t":{"qtr_mo":759,"qtr_total":2277,"yr_mo":699,"yr_total":8388},"mac_m5u_96_4t":{"mo":799,"yr_mo":739,"yr_total":8868},"mac_m5u_512_8t":{"mo":2409,"yr_mo":2279,"yr_total":27348}},"CAD":{"sym":"C$","mac_m6_16_256":{"qtr_mo":329,"qtr_total":987,"yr_mo":289,"yr_total":3468},"mac_m6_16_512":{"qtr_mo":389,"qtr_total":1167,"yr_mo":349,"yr_total":4188},"mac_m5p_24_512":{"qtr_mo":559,"qtr_total":1677,"yr_mo":499,"yr_total":5988},"mac_m4p_48_1t":{"qtr_mo":639,"qtr_total":1917,"yr_mo":589,"yr_total":7068},"mac_m5p_48_1t":{"qtr_mo":799,"qtr_total":2397,"yr_mo":729,"yr_total":8748},"mac_m5u_96_4t":{"mo":839,"yr_mo":769,"yr_total":9228},"mac_m5u_512_8t":{"mo":2519,"yr_mo":2379,"yr_total":28548}},"NZD":{"sym":"NZ$","mac_m6_16_256":{"qtr_mo":399,"qtr_total":1197,"yr_mo":349,"yr_total":4188},"mac_m6_16_512":{"qtr_mo":469,"qtr_total":1407,"yr_mo":419,"yr_total":5028},"mac_m5p_24_512":{"qtr_mo":669,"qtr_total":2007,"yr_mo":599,"yr_total":7188},"mac_m4p_48_1t":{"qtr_mo":769,"qtr_total":2307,"yr_mo":699,"yr_total":8388},"mac_m5p_48_1t":{"qtr_mo":959,"qtr_total":2877,"yr_mo":869,"yr_total":10428},"mac_m5u_96_4t":{"mo":1009,"yr_mo":919,"yr_total":11028},"mac_m5u_512_8t":{"mo":3019,"yr_mo":2849,"yr_total":34188}}};
+    var TPL = {"yr":"年付一次结清 {sym}{total} · 满 12 月机器归您","qtr":"季度付 {sym}{total} / 3 个月（纯租用，不含送机）","mo":"按月续费 {sym}{total} / 月 · 累计满 36 个月机器归您","studio_yr":"年付 {sym}{total} / 年 · 累计满 3 年机器归您","loading":"正在跳转 Airwallex 收银台...","btn":"Airwallex 立即开通","locale":"zh"};
     var cur = 'USD';
     var miniCycle = 'yr';
     var studioCycle = 'mo';
@@ -1226,11 +1241,11 @@
         } else {
           cycle = studioCycle;
           if (cycle === 'yr') {
-            moVal = pd.yr_mo; totalVal = pd.yr_total; tplStr = TPL.yr;
+            moVal = pd.yr_mo; totalVal = pd.yr_total; tplStr = TPL.studio_yr;
             subEl.classList.remove('rental');
           } else {
             moVal = pd.mo; totalVal = pd.mo; tplStr = TPL.mo;
-            subEl.classList.add('rental');
+            subEl.classList.remove('rental');
           }
         }
         if (amtEl) amtEl.textContent = fmt(moVal);

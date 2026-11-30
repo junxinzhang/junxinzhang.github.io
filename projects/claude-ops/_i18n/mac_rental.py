@@ -26,8 +26,8 @@ COPY = {
         "back_home": "← 返回 ClaudeOps 全托管",
         "eyebrow": "Airwallex 全球直付 · 9 国原生宽带物理整机 · 零虚拟化",
         "h1": "海外独享物理 Mac 裸机租购",
-        "lead": "专为本地开源大模型（Ollama / DeepSeek / MLX）、iOS CI/CD 构建与海外原生环境打造。Mac mini 年付 12 个月机器产权归您所有；Mac Studio 旗舰算力支持灵活月付。",
-        "banner_title": "核心政策：年付 12 个月 = 全年原生宽带托管 + 满期真机归您所有",
+        "lead": "专为本地开源大模型（Ollama / DeepSeek / MLX）、iOS CI/CD 构建与海外原生环境打造。Mac mini 年付 12 个月机器产权归您所有；Mac Studio 旗舰算力支持灵活月付，累计满 3 年机器归您所有。",
+        "banner_title": "核心政策：Mac mini 年付 12 月送真机 · Mac Studio 累计满 3 年送真机",
         "banner_sub": "同价云厂商（如 MacStadium / Scaleway）租完收回；Zaokit 年付满 12 个月硬件归属权直接转移给您（邮寄回国邮费与清关自理，或满期后仅需 $49/月继续机房托管）。",
         "mini_tag": "MAC MINI · 仅支持季度付或年付",
         "mini_h2": "Mac mini 物理整机（不支持月付）",
@@ -38,7 +38,11 @@ COPY = {
         "tab_qtr_pill": "纯租用",
         "studio_tag": "MAC STUDIO · 唯一支持月付的裸机",
         "studio_h2": "Mac Studio M5 Ultra 旗舰算力",
-        "studio_sub": "超高统一内存带宽，本地流畅运行 70B–671B 开源大模型与多 Agent 推理集群。支持灵活按月租用，或年付 12 个月满期拥有整机。",
+        "studio_sub": "超高统一内存带宽，本地流畅运行 70B–671B 开源大模型与多 Agent 推理集群。唯一支持灵活按月付的裸机，月付或年付累计满 36 个月（3 年）机器归属权归您所有。",
+        "tab_studio_yr": "年付优惠 · 满 3 年送真机",
+        "tab_studio_yr_pill": "更省钱",
+        "billed_studio_yr": "年付 {sym}{total} / 年 · 累计满 3 年机器归您",
+        "billed_studio_mo": "按月续费 {sym}{total} / 月 · 累计满 36 个月机器归您",
         "tab_mo": "按月付 · 唯一支持月付",
         "tab_mo_pill": "灵活纯租",
         "per_mo": "/月",
@@ -51,6 +55,20 @@ COPY = {
         "qtr_badge": "每 3 个月结算 · 随时可退",
         "mo_badge": "支持按月灵活租用",
         "mini_cards": [
+            {
+                "sku": "mac_m6_16_256",
+                "badge": "入门爆款 · 年付送真机",
+                "name": "Mac mini · M6 芯片（入门）",
+                "spec": "16GB 统一内存 · 256GB SSD",
+                "fit": "适合轻量独立开发、跨境原生住宅环境与 24h 自动化常驻脚本",
+                "features": [
+                    "Apple M6 芯片 · 16GB 统一内存 · 256GB NVMe SSD",
+                    "物理整机独享 + 完整 macOS Root 管理员权限",
+                    "9 国原生本地宽带节点任选（澳/美/新/日/加等）",
+                    "年付 12 个月满期机器归您（邮寄回国邮费自理）",
+                ],
+                "featured": False,
+            },
             {
                 "sku": "mac_m6_16_512",
                 "badge": "引流爆款 · 年付送真机",
@@ -118,7 +136,7 @@ COPY = {
                 "features": [
                     "Apple M5 Ultra 旗舰芯片 · 96GB 超高带宽统一内存",
                     "4TB 超高速原生 SSD，轻松存放多套本地权重与数据集",
-                    "唯一支持按月灵活租用的物理裸机（亦可选年付满 12 月送真机）",
+                    "唯一支持按月灵活租用的物理裸机，累计满 36 个月（3 年）归属权归您",
                     "10Gb 以太网 + 9 国原生机房托管 + 硬件故障极速响应",
                 ],
                 "featured": False,
@@ -132,7 +150,7 @@ COPY = {
                 "features": [
                     "Apple M5 Ultra 满血版 · 512GB 巨量统一内存",
                     "8TB 旗舰级 SSD 存储，告别多卡互联通信瓶颈",
-                    "支持按月租用或年付 12 个月满期产权转移（支持对公发票）",
+                    "支持按月或按年订阅，累计满 36 个月（3 年）满期产权转移（支持对公发票）",
                     "独立机位供电 + 专属网络带宽 + 硬件级完全物理隔离",
                 ],
                 "featured": True,
@@ -160,7 +178,7 @@ COPY = {
         "loading": "正在跳转 Airwallex 收银台...",
         "home_callout_tag": "纯硬件算力",
         "home_callout_title": "不需要 Claude 订阅，只要海外独享物理 Mac 裸机 / 本地大模型算力？",
-        "home_callout_desc": "Mac mini（M6 / M4 Pro / M5 Pro）$159/月起，年付 12 个月满期送真机；Mac Studio M5 Ultra（最高 512GB+8TB）支持灵活月付。",
+        "home_callout_desc": "Mac mini（M6 / M4 Pro / M5 Pro）$209/月起，年付满 12 月送真机；Mac Studio M5 Ultra（96G+4T / 512G+8T）支持灵活月付，累计满 3 年送真机。",
         "home_callout_cta": "查看裸机租购方案 →",
     },
     "zh-tw": {
@@ -170,8 +188,8 @@ COPY = {
         "back_home": "← 返回 ClaudeOps 全託管",
         "eyebrow": "Airwallex 全球直付 · 9 國原生寬頻實體整機 · 零虛擬化",
         "h1": "海外獨享實體 Mac 裸機租購",
-        "lead": "專為本地開源大模型（Ollama / DeepSeek / MLX）、iOS CI/CD 建置與海外原生環境打造。Mac mini 年付 12 個月機器產權歸您所有；Mac Studio 旗艦算力支援彈性月付。",
-        "banner_title": "核心政策：年付 12 個月 = 全年原生寬頻託管 + 滿期真機歸您所有",
+        "lead": "專為本地開源大模型（Ollama / DeepSeek / MLX）、iOS CI/CD 建置與海外原生環境打造。Mac mini 年付 12 個月機器產權歸您所有；Mac Studio 旗艦算力支援彈性月付，累計滿 3 年機器歸您所有。",
+        "banner_title": "核心政策：Mac mini 年付 12 月送真機 · Mac Studio 累計滿 3 年送真機",
         "banner_sub": "同價雲端廠商租完收回；Zaokit 年付滿 12 個月硬體歸屬權直接移轉給您（跨國郵寄運費與關稅自理，或滿期後僅需 $49/月繼續機房託管）。",
         "mini_tag": "MAC MINI · 僅支援季付或年付",
         "mini_h2": "Mac mini 實體整機（不支援月付）",
@@ -182,7 +200,11 @@ COPY = {
         "tab_qtr_pill": "純租用",
         "studio_tag": "MAC STUDIO · 唯一支援月付的裸機",
         "studio_h2": "Mac Studio M5 Ultra 旗艦算力",
-        "studio_sub": "超高統一記憶體頻寬，本地流暢運行 70B–671B 開源大模型與多 Agent 推理叢集。支援彈性按月租用，或年付 12 個月滿期擁有整機。",
+        "studio_sub": "超高統一記憶體頻寬，本地流暢運行 70B–671B 開源大模型與多 Agent 推理叢集。唯一支援彈性按月付的裸機，月付或年付累計滿 36 個月（3 年）機器歸屬權歸您所有。",
+        "tab_studio_yr": "年付優惠 · 滿 3 年送真機",
+        "tab_studio_yr_pill": "更省錢",
+        "billed_studio_yr": "年付 {sym}{total} / 年 · 累計滿 3 年機器歸您",
+        "billed_studio_mo": "按月續費 {sym}{total} / 月 · 累計滿 36 個月機器歸您",
         "tab_mo": "按月付 · 唯一支援月付",
         "tab_mo_pill": "彈性純租",
         "per_mo": "/月",
@@ -195,6 +217,20 @@ COPY = {
         "qtr_badge": "每 3 個月結算 · 隨時可退",
         "mo_badge": "支援按月彈性租用",
         "mini_cards": [
+            {
+                "sku": "mac_m6_16_256",
+                "badge": "入門爆款 · 年付送真機",
+                "name": "Mac mini · M6 晶片（入門）",
+                "spec": "16GB 統一記憶體 · 256GB SSD",
+                "fit": "適合輕量獨立開發、跨境原生住宅環境與 24h 自動化常駐腳本",
+                "features": [
+                    "Apple M6 晶片 · 16GB 統一記憶體 · 256GB NVMe SSD",
+                    "實體整機獨享 + 完整 macOS Root 管理員權限",
+                    "9 國原生本地寬頻節點任選（澳/美/新/日/加等）",
+                    "年付 12 個月滿期機器歸您（跨國運費自理）",
+                ],
+                "featured": False,
+            },
             {
                 "sku": "mac_m6_16_512",
                 "badge": "人氣爆款 · 年付送真機",
@@ -262,7 +298,7 @@ COPY = {
                 "features": [
                     "Apple M5 Ultra 旗艦晶片 · 96GB 超高頻寬統一記憶體",
                     "4TB 超高速原生 SSD，輕鬆存放多套本地權重與資料集",
-                    "唯一支援按月彈性租用的實體裸機（亦可選年付滿 12 月送真機）",
+                    "唯一支援按月彈性租用的實體裸機，累計滿 36 個月（3 年）歸屬權歸您",
                     "10Gb 乙太網 + 9 國原生機房託管 + 硬體故障極速響應",
                 ],
                 "featured": False,
@@ -276,7 +312,7 @@ COPY = {
                 "features": [
                     "Apple M5 Ultra 滿血版 · 512GB 巨量統一記憶體",
                     "8TB 旗艦級 SSD 儲存，告別多卡互聯通訊瓶頸",
-                    "支援按月租用或年付 12 個月滿期產權移轉（支援企業發票）",
+                    "支援按月或按年訂閱，累計滿 36 個月（3 年）滿期產權移轉（支援企業發票）",
                     "獨立機位供電 + 專屬網路頻寬 + 硬體級完全實體隔離",
                 ],
                 "featured": True,
@@ -304,7 +340,7 @@ COPY = {
         "loading": "正在跳轉 Airwallex 收銀台...",
         "home_callout_tag": "純硬體算力",
         "home_callout_title": "不需要 Claude 訂閱，只要海外獨享實體 Mac 裸機 / 本地大模型算力？",
-        "home_callout_desc": "Mac mini（M6 / M4 Pro / M5 Pro）$159/月起，年付 12 個月滿期送真機；Mac Studio M5 Ultra（最高 512GB+8TB）支援彈性月付。",
+        "home_callout_desc": "Mac mini（M6 / M4 Pro / M5 Pro）$209/月起，年付滿 12 月送真機；Mac Studio M5 Ultra（96G+4T / 512G+8T）支援彈性月付，累計滿 3 年送真機。",
         "home_callout_cta": "查看裸機租購方案 →",
     },
     "en": {
@@ -314,8 +350,8 @@ COPY = {
         "back_home": "← Back to ClaudeOps Managed",
         "eyebrow": "Airwallex Global Billing · 9-Country Native Broadband · 100% Bare-Metal",
         "h1": "Dedicated Bare-Metal Mac Rental & Rent-to-Own",
-        "lead": "Built for local open-weights LLMs (Ollama / DeepSeek / MLX), iOS CI/CD builds, and clean overseas native environments. Annual 12-month Mac mini plans transfer full machine ownership to you; Mac Studio M5 Ultra supports flexible monthly rental.",
-        "banner_title": "Rent-to-Own: Pay 12 Months Annual = Full Year Hosting + You Own the Mac",
+        "lead": "Built for local open-weights LLMs (Ollama / DeepSeek / MLX), iOS CI/CD builds, and clean overseas native environments. Annual 12-month Mac mini plans transfer hardware ownership to you; Mac Studio M5 Ultra supports monthly billing with full ownership after 3 years.",
+        "banner_title": "Rent-to-Own: Mac mini 12-Mo Annual = You Own It · Mac Studio 36-Mo = You Own It",
         "banner_sub": "Cloud rivals (MacStadium / Scaleway) charge the same price and keep the hardware. On Zaokit annual plans, full ownership transfers to you after 12 months (worldwide shipping at buyer's expense, or stay hosted from $49/mo).",
         "mini_tag": "MAC MINI · QUARTERLY OR ANNUAL ONLY",
         "mini_h2": "Dedicated Mac mini (Quarterly / Annual)",
@@ -326,7 +362,11 @@ COPY = {
         "tab_qtr_pill": "Rental Only",
         "studio_tag": "MAC STUDIO · ONLY TIER WITH MONTHLY BILLING",
         "studio_h2": "Mac Studio M5 Ultra Flagship Compute",
-        "studio_sub": "Massive unified memory bandwidth for running 70B–671B local models and multi-agent clusters. The only bare-metal tier supporting flexible monthly rental — or choose Annual (12 months) to own the workstation.",
+        "studio_sub": "Massive unified memory bandwidth for running 70B–671B local models and multi-agent clusters. The only bare-metal tier with flexible monthly billing — reach 36 months (3 years) cumulative to own the workstation.",
+        "tab_studio_yr": "Annual Discount · Own at 36 Mo",
+        "tab_studio_yr_pill": "Save More",
+        "billed_studio_yr": "Billed {sym}{total} / yr · Hardware is yours after 36 mo (3 yrs)",
+        "billed_studio_mo": "Billed {sym}{total} / mo · Hardware is yours after 36 mo (3 yrs)",
         "tab_mo": "Monthly · Flexible Rental",
         "tab_mo_pill": "Monthly Available",
         "per_mo": "/mo",
@@ -339,6 +379,20 @@ COPY = {
         "qtr_badge": "3-month cycle · Cancel anytime",
         "mo_badge": "Flexible month-to-month",
         "mini_cards": [
+            {
+                "sku": "mac_m6_16_256",
+                "badge": "Entry Pick · Rent-to-Own",
+                "name": "Mac mini · M6 Chip (Base)",
+                "spec": "16GB Unified Memory · 256GB SSD",
+                "fit": "Best entry point for lightweight dev, clean native IP environments & 24/7 automation",
+                "features": [
+                    "Apple M6 chip · 16GB unified memory · 256GB NVMe SSD",
+                    "100% dedicated physical machine with full macOS root access",
+                    "Choice of 9 native broadband locations (AU/US/SG/JP/CA & more)",
+                    "Annual 12-mo plan transfers full hardware ownership (shipping at cost)",
+                ],
+                "featured": False,
+            },
             {
                 "sku": "mac_m6_16_512",
                 "badge": "Best Value · Rent-to-Own",
@@ -406,7 +460,7 @@ COPY = {
                 "features": [
                     "Apple M5 Ultra silicon · 96GB ultra-high-bandwidth unified memory",
                     "4TB ultra-fast internal SSD for multiple model weights & datasets",
-                    "Supports flexible monthly rental OR 12-month Rent-to-Own",
+                    "Flexible monthly or annual billing — full hardware ownership after 36 months",
                     "10Gb Ethernet · 9-country native hosting · priority hardware support",
                 ],
                 "featured": False,
@@ -420,7 +474,7 @@ COPY = {
                 "features": [
                     "Apple M5 Ultra top-bin silicon · 512GB unified memory",
                     "8TB flagship SSD — zero multi-GPU interconnect bottlenecks",
-                    "Flexible monthly rental or 12-mo Rent-to-Own (corporate invoice ready)",
+                    "Monthly or annual billing — full hardware ownership after 36 months (corporate invoice ready)",
                     "Dedicated power & rack space · 100% hardware-level isolation",
                 ],
                 "featured": True,
@@ -448,7 +502,7 @@ COPY = {
         "loading": "Redirecting to Airwallex Checkout...",
         "home_callout_tag": "BARE-METAL HARDWARE",
         "home_callout_title": "Need a dedicated overseas Mac without Claude subscription (Local LLMs / iOS CI/CD)?",
-        "home_callout_desc": "Mac mini (M6 / M4 Pro / M5 Pro) from $159/mo with 12-month Rent-to-Own; Mac Studio M5 Ultra (up to 512GB+8TB) with flexible monthly billing.",
+        "home_callout_desc": "Mac mini (M6 / M4 Pro / M5 Pro) from $209/mo with 12-mo Rent-to-Own; Mac Studio M5 Ultra (96GB+4TB / 512GB+8TB) with monthly billing & 36-mo Rent-to-Own.",
         "home_callout_cta": "Explore Bare-Metal Mac Rental →",
     },
 }
@@ -479,7 +533,7 @@ MAC_RENTAL_CSS = """
     .mr-tbtn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 9px; border: 0; background: transparent; color: var(--muted); font-size: 13.5px; font-weight: 600; cursor: pointer; transition: .18s; }
     .mr-tbtn.active { background: var(--primary, #d97757); color: #fff; }
     .mr-tpill { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: rgba(255,255,255,.16); font-weight: 700; }
-    .mr-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .mr-grid-4 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
     .mr-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
     @media (max-width: 1120px) { .mr-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 680px) { .mr-grid-4, .mr-grid-2 { grid-template-columns: 1fr; } }
@@ -578,7 +632,7 @@ def render_mac_rental(loc: dict, d: dict, shared: dict, base_css: str, helpers: 
         b_cls = "btn btn-primary" if card.get("featured") else "btn btn-ghost"
         lis = "".join(f"<li>{esc(x)}</li>" for x in card["features"])
         href = f"/api/airwallex/checkout?plan={sku}_mo_{def_cur}&locale={slug}"
-        subnote = cp["billed_mo"].format(sym=sym, total=fmt_num(pd["mo"]))
+        subnote = cp["billed_studio_mo"].format(sym=sym, total=fmt_num(pd["mo"]))
         studio_cards_html.append(
             f'          <article class="{f_cls}" data-sku="{sku}" data-kind="studio">\n'
             f'            <div>\n'
@@ -588,7 +642,7 @@ def render_mac_rental(loc: dict, d: dict, shared: dict, base_css: str, helpers: 
             f'              <div class="mr-spec">{esc(card["spec"])}</div>\n'
             f'              <p class="mr-fit">{esc(card["fit"])}</p>\n'
             f'              <div class="mr-price-row"><sup data-sym>{esc(sym)}</sup><span class="amt" data-amt>{fmt_num(pd["mo"])}</span><small>{esc(cp["per_mo"])}</small></div>\n'
-            f'              <p class="mr-subnote rental" data-subnote>{esc(subnote)}</p>\n'
+            f'              <p class="mr-subnote" data-subnote>{esc(subnote)}</p>\n'
             f'              <ul class="mr-list">{lis}</ul>\n'
             f'            </div>\n'
             f'            <div class="mr-actions">\n'
@@ -604,7 +658,8 @@ def render_mac_rental(loc: dict, d: dict, shared: dict, base_css: str, helpers: 
     tpl_json = json.dumps({
         "yr": cp["billed_yr"],
         "qtr": cp["billed_qtr"],
-        "mo": cp["billed_mo"],
+        "mo": cp["billed_studio_mo"],
+        "studio_yr": cp["billed_studio_yr"],
         "loading": cp["loading"],
         "btn": cp["btn_airwallex"],
         "locale": slug,
@@ -708,7 +763,7 @@ def render_mac_rental(loc: dict, d: dict, shared: dict, base_css: str, helpers: 
           </div>
           <div class="mr-toggle" id="studio-toggle" role="tablist">
             <button type="button" class="mr-tbtn active" data-studio-cycle="mo">{esc(cp["tab_mo"])} <span class="mr-tpill">{esc(cp["tab_mo_pill"])}</span></button>
-            <button type="button" class="mr-tbtn" data-studio-cycle="yr">{esc(cp["tab_yr"])} <span class="mr-tpill">{esc(cp["tab_yr_pill"])}</span></button>
+            <button type="button" class="mr-tbtn" data-studio-cycle="yr">{esc(cp["tab_studio_yr"])} <span class="mr-tpill">{esc(cp["tab_studio_yr_pill"])}</span></button>
           </div>
         </div>
         <div class="mr-grid-2">
@@ -797,11 +852,11 @@ def render_mac_rental(loc: dict, d: dict, shared: dict, base_css: str, helpers: 
         }} else {{
           cycle = studioCycle;
           if (cycle === 'yr') {{
-            moVal = pd.yr_mo; totalVal = pd.yr_total; tplStr = TPL.yr;
+            moVal = pd.yr_mo; totalVal = pd.yr_total; tplStr = TPL.studio_yr;
             subEl.classList.remove('rental');
           }} else {{
             moVal = pd.mo; totalVal = pd.mo; tplStr = TPL.mo;
-            subEl.classList.add('rental');
+            subEl.classList.remove('rental');
           }}
         }}
         if (amtEl) amtEl.textContent = fmt(moVal);

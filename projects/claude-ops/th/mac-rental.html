@@ -925,7 +925,7 @@
     .mr-tbtn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 9px; border: 0; background: transparent; color: var(--muted); font-size: 13.5px; font-weight: 600; cursor: pointer; transition: .18s; }
     .mr-tbtn.active { background: var(--primary, #d97757); color: #fff; }
     .mr-tpill { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: rgba(255,255,255,.16); font-weight: 700; }
-    .mr-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .mr-grid-4 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
     .mr-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
     @media (max-width: 1120px) { .mr-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 680px) { .mr-grid-4, .mr-grid-2 { grid-template-columns: 1fr; } }
@@ -1001,9 +1001,9 @@
       <div class="container">
         <div class="mr-eyebrow">Airwallex Global Billing · 9-Country Native Broadband · 100% Bare-Metal</div>
         <h1>Dedicated Bare-Metal Mac Rental &amp; Rent-to-Own</h1>
-        <p class="mr-lead">Built for local open-weights LLMs (Ollama / DeepSeek / MLX), iOS CI/CD builds, and clean overseas native environments. Annual 12-month Mac mini plans transfer full machine ownership to you; Mac Studio M5 Ultra supports flexible monthly rental.</p>
+        <p class="mr-lead">Built for local open-weights LLMs (Ollama / DeepSeek / MLX), iOS CI/CD builds, and clean overseas native environments. Annual 12-month Mac mini plans transfer hardware ownership to you; Mac Studio M5 Ultra supports monthly billing with full ownership after 3 years.</p>
         <div class="mr-banner">
-          <strong>Rent-to-Own: Pay 12 Months Annual = Full Year Hosting + You Own the Mac</strong>
+          <strong>Rent-to-Own: Mac mini 12-Mo Annual = You Own It · Mac Studio 36-Mo = You Own It</strong>
           <span>Cloud rivals (MacStadium / Scaleway) charge the same price and keep the hardware. On Zaokit annual plans, full ownership transfers to you after 12 months (worldwide shipping at buyer&#x27;s expense, or stay hosted from $49/mo).</span>
         </div>
         <div class="mr-cur-wrap" role="group" aria-label="Currency">
@@ -1032,6 +1032,21 @@
           </div>
         </div>
         <div class="mr-grid-4">
+          <article class="mr-card" data-sku="mac_m6_16_256" data-kind="mini">
+            <div>
+              <span class="mr-badge">Entry Pick · Rent-to-Own</span>
+              <div class="mr-img-box"><img src="../assets/mac-rental/mac-mini-tile.png" alt="Mac mini · M6 Chip (Base)" loading="lazy"></div>
+              <h3>Mac mini · M6 Chip (Base)</h3>
+              <div class="mr-spec">16GB Unified Memory · 256GB SSD</div>
+              <p class="mr-fit">Best entry point for lightweight dev, clean native IP environments &amp; 24/7 automation</p>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>209</span><small>/mo</small></div>
+              <p class="mr-subnote" data-subnote>Billed $2,508 upfront / yr · Hardware is yours after 12 mo</p>
+              <ul class="mr-list"><li>Apple M6 chip · 16GB unified memory · 256GB NVMe SSD</li><li>100% dedicated physical machine with full macOS root access</li><li>Choice of 9 native broadband locations (AU/US/SG/JP/CA &amp; more)</li><li>Annual 12-mo plan transfers full hardware ownership (shipping at cost)</li></ul>
+            </div>
+            <div class="mr-actions">
+              <a class="btn btn-ghost" data-awx-btn href="/api/airwallex/checkout?plan=mac_m6_16_256_yr_USD&amp;locale=th">Checkout with Airwallex</a>
+            </div>
+          </article>
           <article class="mr-card featured" data-sku="mac_m6_16_512" data-kind="mini">
             <div>
               <span class="mr-badge">Best Value · Rent-to-Own</span>
@@ -1039,8 +1054,8 @@
               <h3>Mac mini · M6 Chip</h3>
               <div class="mr-spec">16GB Unified Memory · 512GB SSD</div>
               <p class="mr-fit">Ideal for indie developers, overseas native environments, 24/7 automation &amp; light AI workflows</p>
-              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>159</span><small>/mo</small></div>
-              <p class="mr-subnote" data-subnote>Billed $1,908 upfront / yr · Hardware is yours after 12 mo</p>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>249</span><small>/mo</small></div>
+              <p class="mr-subnote" data-subnote>Billed $2,988 upfront / yr · Hardware is yours after 12 mo</p>
               <ul class="mr-list"><li>Apple M6 chip · 16GB unified memory · 512GB NVMe SSD</li><li>100% dedicated physical machine with full macOS root access</li><li>Choice of 9 native broadband locations (AU/US/SG/JP/CA &amp; more)</li><li>Annual 12-mo plan transfers full hardware ownership (shipping at cost)</li></ul>
             </div>
             <div class="mr-actions">
@@ -1054,8 +1069,8 @@
               <h3>Mac mini · M4 Pro Chip</h3>
               <div class="mr-spec">48GB Unified Memory · 1TB SSD</div>
               <p class="mr-fit">Built for heavy Xcode/Docker builds, local 32B quantized LLMs &amp; multi-container workloads</p>
-              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>269</span><small>/mo</small></div>
-              <p class="mr-subnote" data-subnote>Billed $3,228 upfront / yr · Hardware is yours after 12 mo</p>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>419</span><small>/mo</small></div>
+              <p class="mr-subnote" data-subnote>Billed $5,028 upfront / yr · Hardware is yours after 12 mo</p>
               <ul class="mr-list"><li>Apple M4 Pro chip · 48GB unified memory · 1TB NVMe SSD</li><li>High memory bandwidth for local 32B models &amp; parallel builds</li><li>Thunderbolt 5 architecture · Dedicated bare-metal + root</li><li>Annual 12-mo plan transfers full ownership (or $49/mo colocation after)</li></ul>
             </div>
             <div class="mr-actions">
@@ -1069,8 +1084,8 @@
               <h3>Mac mini · M5 Pro Chip</h3>
               <div class="mr-spec">24GB Unified Memory · 512GB SSD</div>
               <p class="mr-fit">Great for fast iOS/macOS CI/CD pipelines needing latest-gen single-core &amp; GPU speed</p>
-              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>229</span><small>/mo</small></div>
-              <p class="mr-subnote" data-subnote>Billed $2,748 upfront / yr · Hardware is yours after 12 mo</p>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>359</span><small>/mo</small></div>
+              <p class="mr-subnote" data-subnote>Billed $4,308 upfront / yr · Hardware is yours after 12 mo</p>
               <ul class="mr-list"><li>Apple M5 Pro chip · 24GB unified memory · 512GB NVMe SSD</li><li>Next-gen Neural Engine for faster builds &amp; local inference</li><li>Dedicated hardware · SSH, Screen Sharing &amp; RustDesk unlocked</li><li>Annual 12-mo plan transfers full hardware ownership (shipping at cost)</li></ul>
             </div>
             <div class="mr-actions">
@@ -1084,8 +1099,8 @@
               <h3>Mac mini · M5 Pro Chip</h3>
               <div class="mr-spec">48GB Unified Memory · 1TB SSD</div>
               <p class="mr-fit">Designed for full-stack teams, multi-agent local concurrency &amp; 48GB private model hosting</p>
-              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>319</span><small>/mo</small></div>
-              <p class="mr-subnote" data-subnote>Billed $3,828 upfront / yr · Hardware is yours after 12 mo</p>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>519</span><small>/mo</small></div>
+              <p class="mr-subnote" data-subnote>Billed $6,228 upfront / yr · Hardware is yours after 12 mo</p>
               <ul class="mr-list"><li>Apple M5 Pro chip · 48GB unified memory · 1TB NVMe SSD</li><li>48GB unified memory + latest M5 Pro compute architecture</li><li>9-country native broadband + Apple official hardware warranty</li><li>Annual 12-mo plan transfers full ownership (or $49/mo colocation after)</li></ul>
             </div>
             <div class="mr-actions">
@@ -1102,11 +1117,11 @@
           <div>
             <p class="section-tag">MAC STUDIO · ONLY TIER WITH MONTHLY BILLING</p>
             <h2>Mac Studio M5 Ultra Flagship Compute</h2>
-            <p>Massive unified memory bandwidth for running 70B–671B local models and multi-agent clusters. The only bare-metal tier supporting flexible monthly rental — or choose Annual (12 months) to own the workstation.</p>
+            <p>Massive unified memory bandwidth for running 70B–671B local models and multi-agent clusters. The only bare-metal tier with flexible monthly billing — reach 36 months (3 years) cumulative to own the workstation.</p>
           </div>
           <div class="mr-toggle" id="studio-toggle" role="tablist">
             <button type="button" class="mr-tbtn active" data-studio-cycle="mo">Monthly · Flexible Rental <span class="mr-tpill">Monthly Available</span></button>
-            <button type="button" class="mr-tbtn" data-studio-cycle="yr">Annual (12 Mo) · Own the Mac <span class="mr-tpill">Rent-to-Own</span></button>
+            <button type="button" class="mr-tbtn" data-studio-cycle="yr">Annual Discount · Own at 36 Mo <span class="mr-tpill">Save More</span></button>
           </div>
         </div>
         <div class="mr-grid-2">
@@ -1118,8 +1133,8 @@
               <div class="mr-spec">96GB Unified Memory · 4TB SSD</div>
               <p class="mr-fit">Built for 70B–120B local open-weights LLMs, multi-agent clusters &amp; 4K/8K rendering</p>
               <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>599</span><small>/mo</small></div>
-              <p class="mr-subnote rental" data-subnote>Billed $599 monthly (flexible rental)</p>
-              <ul class="mr-list"><li>Apple M5 Ultra silicon · 96GB ultra-high-bandwidth unified memory</li><li>4TB ultra-fast internal SSD for multiple model weights &amp; datasets</li><li>Supports flexible monthly rental OR 12-month Rent-to-Own</li><li>10Gb Ethernet · 9-country native hosting · priority hardware support</li></ul>
+              <p class="mr-subnote" data-subnote>Billed $599 / mo · Hardware is yours after 36 mo (3 yrs)</p>
+              <ul class="mr-list"><li>Apple M5 Ultra silicon · 96GB ultra-high-bandwidth unified memory</li><li>4TB ultra-fast internal SSD for multiple model weights &amp; datasets</li><li>Flexible monthly or annual billing — full hardware ownership after 36 months</li><li>10Gb Ethernet · 9-country native hosting · priority hardware support</li></ul>
             </div>
             <div class="mr-actions">
               <a class="btn btn-ghost" data-awx-btn href="/api/airwallex/checkout?plan=mac_m5u_96_4t_mo_USD&amp;locale=th">Checkout with Airwallex</a>
@@ -1133,9 +1148,9 @@
               <h3>Mac Studio · M5 Ultra Maxed</h3>
               <div class="mr-spec">512GB Unified Memory · 8TB SSD</div>
               <p class="mr-fit">Run full DeepSeek-R1 / 671B parameter models privately on a single workstation</p>
-              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>1,499</span><small>/mo</small></div>
-              <p class="mr-subnote rental" data-subnote>Billed $1,499 monthly (flexible rental)</p>
-              <ul class="mr-list"><li>Apple M5 Ultra top-bin silicon · 512GB unified memory</li><li>8TB flagship SSD — zero multi-GPU interconnect bottlenecks</li><li>Flexible monthly rental or 12-mo Rent-to-Own (corporate invoice ready)</li><li>Dedicated power &amp; rack space · 100% hardware-level isolation</li></ul>
+              <div class="mr-price-row"><sup data-sym>$</sup><span class="amt" data-amt>1,799</span><small>/mo</small></div>
+              <p class="mr-subnote" data-subnote>Billed $1,799 / mo · Hardware is yours after 36 mo (3 yrs)</p>
+              <ul class="mr-list"><li>Apple M5 Ultra top-bin silicon · 512GB unified memory</li><li>8TB flagship SSD — zero multi-GPU interconnect bottlenecks</li><li>Monthly or annual billing — full hardware ownership after 36 months (corporate invoice ready)</li><li>Dedicated power &amp; rack space · 100% hardware-level isolation</li></ul>
             </div>
             <div class="mr-actions">
               <a class="btn btn-primary" data-awx-btn href="/api/airwallex/checkout?plan=mac_m5u_512_8t_mo_USD&amp;locale=th">Checkout with Airwallex</a>
@@ -1178,8 +1193,8 @@
 
   <script>
   (function(){
-    var PRICES = {"USD":{"sym":"$","mac_m6_16_512":{"qtr_mo":179,"qtr_total":537,"yr_mo":159,"yr_total":1908},"mac_m4p_48_1t":{"qtr_mo":299,"qtr_total":897,"yr_mo":269,"yr_total":3228},"mac_m5p_24_512":{"qtr_mo":259,"qtr_total":777,"yr_mo":229,"yr_total":2748},"mac_m5p_48_1t":{"qtr_mo":359,"qtr_total":1077,"yr_mo":319,"yr_total":3828},"mac_m5u_96_4t":{"mo":599,"yr_mo":799,"yr_total":9588},"mac_m5u_512_8t":{"mo":1499,"yr_mo":1899,"yr_total":22788}},"CNY":{"sym":"¥","mac_m6_16_512":{"qtr_mo":1299,"qtr_total":3897,"yr_mo":1149,"yr_total":13788},"mac_m4p_48_1t":{"qtr_mo":2169,"qtr_total":6507,"yr_mo":1949,"yr_total":23388},"mac_m5p_24_512":{"qtr_mo":1879,"qtr_total":5637,"yr_mo":1659,"yr_total":19908},"mac_m5p_48_1t":{"qtr_mo":2599,"qtr_total":7797,"yr_mo":2309,"yr_total":27708},"mac_m5u_96_4t":{"mo":4339,"yr_mo":5789,"yr_total":69468},"mac_m5u_512_8t":{"mo":10869,"yr_mo":13769,"yr_total":165228}},"AUD":{"sym":"A$","mac_m6_16_512":{"qtr_mo":279,"qtr_total":837,"yr_mo":249,"yr_total":2988},"mac_m4p_48_1t":{"qtr_mo":459,"qtr_total":1377,"yr_mo":419,"yr_total":5028},"mac_m5p_24_512":{"qtr_mo":399,"qtr_total":1197,"yr_mo":349,"yr_total":4188},"mac_m5p_48_1t":{"qtr_mo":559,"qtr_total":1677,"yr_mo":489,"yr_total":5868},"mac_m5u_96_4t":{"mo":929,"yr_mo":1239,"yr_total":14868},"mac_m5u_512_8t":{"mo":2319,"yr_mo":2939,"yr_total":35268}},"EUR":{"sym":"€","mac_m6_16_512":{"qtr_mo":159,"qtr_total":477,"yr_mo":149,"yr_total":1788},"mac_m4p_48_1t":{"qtr_mo":279,"qtr_total":837,"yr_mo":249,"yr_total":2988},"mac_m5p_24_512":{"qtr_mo":239,"qtr_total":717,"yr_mo":209,"yr_total":2508},"mac_m5p_48_1t":{"qtr_mo":329,"qtr_total":987,"yr_mo":289,"yr_total":3468},"mac_m5u_96_4t":{"mo":549,"yr_mo":739,"yr_total":8868},"mac_m5u_512_8t":{"mo":1379,"yr_mo":1749,"yr_total":20988}},"SGD":{"sym":"S$","mac_m6_16_512":{"qtr_mo":239,"qtr_total":717,"yr_mo":209,"yr_total":2508},"mac_m4p_48_1t":{"qtr_mo":399,"qtr_total":1197,"yr_mo":359,"yr_total":4308},"mac_m5p_24_512":{"qtr_mo":349,"qtr_total":1047,"yr_mo":309,"yr_total":3708},"mac_m5p_48_1t":{"qtr_mo":479,"qtr_total":1437,"yr_mo":429,"yr_total":5148},"mac_m5u_96_4t":{"mo":799,"yr_mo":1069,"yr_total":12828},"mac_m5u_512_8t":{"mo":2009,"yr_mo":2539,"yr_total":30468}},"CAD":{"sym":"C$","mac_m6_16_512":{"qtr_mo":249,"qtr_total":747,"yr_mo":219,"yr_total":2628},"mac_m4p_48_1t":{"qtr_mo":419,"qtr_total":1257,"yr_mo":379,"yr_total":4548},"mac_m5p_24_512":{"qtr_mo":359,"qtr_total":1077,"yr_mo":319,"yr_total":3828},"mac_m5p_48_1t":{"qtr_mo":499,"qtr_total":1497,"yr_mo":449,"yr_total":5388},"mac_m5u_96_4t":{"mo":839,"yr_mo":1119,"yr_total":13428},"mac_m5u_512_8t":{"mo":2099,"yr_mo":2659,"yr_total":31908}},"NZD":{"sym":"NZ$","mac_m6_16_512":{"qtr_mo":299,"qtr_total":897,"yr_mo":269,"yr_total":3228},"mac_m4p_48_1t":{"qtr_mo":499,"qtr_total":1497,"yr_mo":449,"yr_total":5388},"mac_m5p_24_512":{"qtr_mo":439,"qtr_total":1317,"yr_mo":379,"yr_total":4548},"mac_m5p_48_1t":{"qtr_mo":599,"qtr_total":1797,"yr_mo":539,"yr_total":6468},"mac_m5u_96_4t":{"mo":1009,"yr_mo":1339,"yr_total":16068},"mac_m5u_512_8t":{"mo":2519,"yr_mo":3189,"yr_total":38268}}};
-    var TPL = {"yr":"Billed {sym}{total} upfront / yr · Hardware is yours after 12 mo","qtr":"Billed {sym}{total} every 3 months (rental only)","mo":"Billed {sym}{total} monthly (flexible rental)","loading":"Redirecting to Airwallex Checkout...","btn":"Checkout with Airwallex","locale":"th"};
+    var PRICES = {"USD":{"sym":"$","mac_m6_16_256":{"qtr_mo":239,"qtr_total":717,"yr_mo":209,"yr_total":2508},"mac_m6_16_512":{"qtr_mo":279,"qtr_total":837,"yr_mo":249,"yr_total":2988},"mac_m5p_24_512":{"qtr_mo":399,"qtr_total":1197,"yr_mo":359,"yr_total":4308},"mac_m4p_48_1t":{"qtr_mo":459,"qtr_total":1377,"yr_mo":419,"yr_total":5028},"mac_m5p_48_1t":{"qtr_mo":569,"qtr_total":1707,"yr_mo":519,"yr_total":6228},"mac_m5u_96_4t":{"mo":599,"yr_mo":549,"yr_total":6588},"mac_m5u_512_8t":{"mo":1799,"yr_mo":1699,"yr_total":20388}},"CNY":{"sym":"¥","mac_m6_16_256":{"qtr_mo":1729,"qtr_total":5187,"yr_mo":1519,"yr_total":18228},"mac_m6_16_512":{"qtr_mo":2019,"qtr_total":6057,"yr_mo":1809,"yr_total":21708},"mac_m5p_24_512":{"qtr_mo":2889,"qtr_total":8667,"yr_mo":2599,"yr_total":31188},"mac_m4p_48_1t":{"qtr_mo":3329,"qtr_total":9987,"yr_mo":3039,"yr_total":36468},"mac_m5p_48_1t":{"qtr_mo":4129,"qtr_total":12387,"yr_mo":3759,"yr_total":45108},"mac_m5u_96_4t":{"mo":4339,"yr_mo":3979,"yr_total":47748},"mac_m5u_512_8t":{"mo":13039,"yr_mo":12319,"yr_total":147828}},"AUD":{"sym":"A$","mac_m6_16_256":{"qtr_mo":369,"qtr_total":1107,"yr_mo":319,"yr_total":3828},"mac_m6_16_512":{"qtr_mo":429,"qtr_total":1287,"yr_mo":389,"yr_total":4668},"mac_m5p_24_512":{"qtr_mo":619,"qtr_total":1857,"yr_mo":559,"yr_total":6708},"mac_m4p_48_1t":{"qtr_mo":709,"qtr_total":2127,"yr_mo":649,"yr_total":7788},"mac_m5p_48_1t":{"qtr_mo":879,"qtr_total":2637,"yr_mo":799,"yr_total":9588},"mac_m5u_96_4t":{"mo":929,"yr_mo":849,"yr_total":10188},"mac_m5u_512_8t":{"mo":2789,"yr_mo":2629,"yr_total":31548}},"EUR":{"sym":"€","mac_m6_16_256":{"qtr_mo":219,"qtr_total":657,"yr_mo":189,"yr_total":2268},"mac_m6_16_512":{"qtr_mo":259,"qtr_total":777,"yr_mo":229,"yr_total":2748},"mac_m5p_24_512":{"qtr_mo":369,"qtr_total":1107,"yr_mo":329,"yr_total":3948},"mac_m4p_48_1t":{"qtr_mo":419,"qtr_total":1257,"yr_mo":389,"yr_total":4668},"mac_m5p_48_1t":{"qtr_mo":519,"qtr_total":1557,"yr_mo":479,"yr_total":5748},"mac_m5u_96_4t":{"mo":549,"yr_mo":509,"yr_total":6108},"mac_m5u_512_8t":{"mo":1659,"yr_mo":1559,"yr_total":18708}},"SGD":{"sym":"S$","mac_m6_16_256":{"qtr_mo":319,"qtr_total":957,"yr_mo":279,"yr_total":3348},"mac_m6_16_512":{"qtr_mo":369,"qtr_total":1107,"yr_mo":329,"yr_total":3948},"mac_m5p_24_512":{"qtr_mo":529,"qtr_total":1587,"yr_mo":479,"yr_total":5748},"mac_m4p_48_1t":{"qtr_mo":619,"qtr_total":1857,"yr_mo":559,"yr_total":6708},"mac_m5p_48_1t":{"qtr_mo":759,"qtr_total":2277,"yr_mo":699,"yr_total":8388},"mac_m5u_96_4t":{"mo":799,"yr_mo":739,"yr_total":8868},"mac_m5u_512_8t":{"mo":2409,"yr_mo":2279,"yr_total":27348}},"CAD":{"sym":"C$","mac_m6_16_256":{"qtr_mo":329,"qtr_total":987,"yr_mo":289,"yr_total":3468},"mac_m6_16_512":{"qtr_mo":389,"qtr_total":1167,"yr_mo":349,"yr_total":4188},"mac_m5p_24_512":{"qtr_mo":559,"qtr_total":1677,"yr_mo":499,"yr_total":5988},"mac_m4p_48_1t":{"qtr_mo":639,"qtr_total":1917,"yr_mo":589,"yr_total":7068},"mac_m5p_48_1t":{"qtr_mo":799,"qtr_total":2397,"yr_mo":729,"yr_total":8748},"mac_m5u_96_4t":{"mo":839,"yr_mo":769,"yr_total":9228},"mac_m5u_512_8t":{"mo":2519,"yr_mo":2379,"yr_total":28548}},"NZD":{"sym":"NZ$","mac_m6_16_256":{"qtr_mo":399,"qtr_total":1197,"yr_mo":349,"yr_total":4188},"mac_m6_16_512":{"qtr_mo":469,"qtr_total":1407,"yr_mo":419,"yr_total":5028},"mac_m5p_24_512":{"qtr_mo":669,"qtr_total":2007,"yr_mo":599,"yr_total":7188},"mac_m4p_48_1t":{"qtr_mo":769,"qtr_total":2307,"yr_mo":699,"yr_total":8388},"mac_m5p_48_1t":{"qtr_mo":959,"qtr_total":2877,"yr_mo":869,"yr_total":10428},"mac_m5u_96_4t":{"mo":1009,"yr_mo":919,"yr_total":11028},"mac_m5u_512_8t":{"mo":3019,"yr_mo":2849,"yr_total":34188}}};
+    var TPL = {"yr":"Billed {sym}{total} upfront / yr · Hardware is yours after 12 mo","qtr":"Billed {sym}{total} every 3 months (rental only)","mo":"Billed {sym}{total} / mo · Hardware is yours after 36 mo (3 yrs)","studio_yr":"Billed {sym}{total} / yr · Hardware is yours after 36 mo (3 yrs)","loading":"Redirecting to Airwallex Checkout...","btn":"Checkout with Airwallex","locale":"th"};
     var cur = 'USD';
     var miniCycle = 'yr';
     var studioCycle = 'mo';
@@ -1226,11 +1241,11 @@
         } else {
           cycle = studioCycle;
           if (cycle === 'yr') {
-            moVal = pd.yr_mo; totalVal = pd.yr_total; tplStr = TPL.yr;
+            moVal = pd.yr_mo; totalVal = pd.yr_total; tplStr = TPL.studio_yr;
             subEl.classList.remove('rental');
           } else {
             moVal = pd.mo; totalVal = pd.mo; tplStr = TPL.mo;
-            subEl.classList.add('rental');
+            subEl.classList.remove('rental');
           }
         }
         if (amtEl) amtEl.textContent = fmt(moVal);
